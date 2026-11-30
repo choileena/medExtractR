@@ -3,7 +3,6 @@
 \docType{package}
 \name{medExtractR-package}
 \alias{medExtractR-package}
-\alias{_PACKAGE}
 \title{Medication Extraction With R}
 \description{
 Provides a function \code{\link{medExtractR}} for extracting

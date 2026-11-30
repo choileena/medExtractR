@@ -1,12 +1,12 @@
 #' Internal String Functions
 #'
-#' code{stringPlaceExact}: find location of string, using exact match
+#' \code{stringPlaceExact}: find location of string, using exact match
 #'
-#' code{stringPlaceFuzzy}: find location of string, using partial match
+#' \code{stringPlaceFuzzy}: find location of string, using partial match
 #'
-#' code{stringPlace}: find location of string, generic
+#' \code{stringPlace}: find location of string, generic
 #'
-#' code{checkFuzzy}: check for "close" string matches
+#' \code{checkFuzzy}: check for "close" string matches
 #'
 #' @name strings-internal
 #' @aliases stringPlaceExact stringPlaceFuzzy stringPlace checkFuzzy

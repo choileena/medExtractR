@@ -11,13 +11,13 @@
 stringPlaceExact(needle, haystack, ignore.case = TRUE)
 }
 \description{
-code{stringPlaceExact}: find location of string, using exact match
+\code{stringPlaceExact}: find location of string, using exact match
 }
 \details{
-code{stringPlaceFuzzy}: find location of string, using partial match
+\code{stringPlaceFuzzy}: find location of string, using partial match
 
-code{stringPlace}: find location of string, generic
+\code{stringPlace}: find location of string, generic
 
-code{checkFuzzy}: check for "close" string matches
+\code{checkFuzzy}: check for "close" string matches
 }
 \keyword{internal}
